@@ -1,0 +1,129 @@
+@font-face {
+    font-family: 'Big_shoulders';
+    src:url('./assets/fonts/big/BigShouldersDisplay-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  font-family: "Lexend Deca", Arial, Helvetica, sans-serif sans-serif;
+    background-color: hsl(0, 0%, 95%);
+    color: hsla(0, 0%, 100%, 0.75);
+    line-height: 1.6;
+    font-weight: 400;
+    font-size: 15px;
+}
+h2{
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 1em 0 .5em;
+    font-family: 'Big_shoulders', sans-serif;
+    text-transform: uppercase;
+    color: hsl(0, 0%, 95%);
+    line-height: 1.2;
+}
+button{
+    background-color: hsl(0, 0%, 95%);
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+    border-radius: 2em;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 4em;
+}
+p{
+    font-size: 1rem;
+    margin: 20px 0;
+    line-height: 1.5;
+    /* text-align: left; */
+}
+.container{
+    width: 80%;
+    max-width: 1440px;
+    min-width: 375px;
+    margin: auto;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+}
+@media screen and (max-width: 768px) {
+    body{
+        font-size: 14px;
+        line-height: 1.5;
+        /* padding: 2em 0; */
+    }
+    .container{
+        flex-direction: column;
+        width: 100%;
+    border-radius: 5px;
+
+        /* padding: 2em 0; */
+    }
+    .main{
+        height: auto;
+        padding: 20px 10px;
+        /* margin-bottom: 20px; */
+
+    }   
+    
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+.sedans, .suvs, .luxury{
+    background-color: hsl(0, 0%, 100%);
+    padding: 3em;
+    /* text-align: center; */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.sedans{
+    background-color: hsl(31, 77%, 52%);
+
+}
+.suvs{
+    background-color: hsl(184, 100%, 22%);
+}
+.luxury{
+    background-color: hsl(179, 100%, 13%);
+}
+
+.main{
+    display: flex;
+    /* flex-direction: column; */
+    border-radius: 10px;
+    background-color: hsl(0, 0%, 95%);
+    min-height: 100vh;
+    
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .sedans, .suvs, .luxury {
+    padding: 2em;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+}
